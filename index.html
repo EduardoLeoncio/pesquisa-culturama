@@ -99,16 +99,16 @@
                 <legend>Habitos</legend>
 
                 <p>Redes sociais:</p>
-                <input id="instagram" type="checkbox" name="social" value="instagram">
+                <input id="instagram" type="checkbox" name="userSocial" value="instagram">
                 <label for="instagram">Instagram</label>
                 <br>
-                <input id="facebook" type="checkbox" name="social" value="facebook">
+                <input id="facebook" type="checkbox" name="userSocial" value="facebook">
                 <label for="facebook">Facebook</label>
                 <br>
-                <input id="linkedin" type="checkbox" name="social" value="linkedin">
+                <input id="linkedin" type="checkbox" name="userSocial" value="linkedin">
                 <label for="linkedin">LinkedIn</label>
                 <br>
-                <input id="x" type="checkbox" name="social" value="x">
+                <input id="x" type="checkbox" name="userSocial" value="x">
                 <label for="x">X</label>
                 <br>
                 <label for="musicStyle">Estilo Musical:</label>
@@ -143,8 +143,19 @@
                 <br>
                 <textarea id="opinion" name="userOpinion" rows="4" cols="50" placeholder="Escreva aqui..."></textarea>
             </fieldset>
+            <fieldset>
+                <legend>Confirmacoes</legend>
+                
+                <input type="checkbox" name="userLgpd" id="userLgpdTerm" value="accepted" required>
+                <label for="userLgpdTerm">Li e concordo com a política de privacidade. Aceito participar da pesquisa.</label><br>
+
+                <input type="checkbox" name="userGetResult" id="getResult" value="accepted">
+                <label for="getResult">Desejo receber informações sobre a pesquisa por e-mail.</label><br>
+
+            </fieldset>
 
             <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
         </form>
     </section>
     <footer>
