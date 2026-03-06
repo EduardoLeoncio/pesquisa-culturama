@@ -48,6 +48,10 @@ legend {
     padding: 0 10px;
 }
 
+p {
+    margin-bottom: 10px;
+}
+
 label {
     display: inline-block;
     margin-bottom: 5px;
@@ -76,4 +80,49 @@ input[type="checkbox"] {
 input[type="color"] {
     height: 20px;
     padding: 0 5px;
+}
+
+input[type="file"]:hover,
+input[type="date"]:hover,
+input[type="color"]:hover,
+input[type="radio"]:hover {
+    cursor: pointer;
+}
+
+input[type="file"]::-webkit-file-upload-button:hover,
+input[type="date"]::-webkit-calendar-picker-indicator:hover{
+    cursor: pointer;
+}
+
+input:required:invalid,
+select:required:invalid,
+textarea:required:invalid {
+    border-color: red;
+}
+
+input:required:valid,
+select:required:valid,
+textarea:required:valid {
+    border-color: green;
+}
+
+button {
+    width: 100px;
+    height: 25px;
+    margin-right: 10px;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+button[type="submit"]:hover {
+    background-color: #1e4d20;
+    color: white;
+    border-color: #333;
+}
+
+button[type="reset"]:hover {
+    background-color: #701f1f;
+    color: white;
+    border-color: #333;
 }
