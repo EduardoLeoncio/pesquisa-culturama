@@ -75,6 +75,7 @@ input[type="radio"],
 input[type="checkbox"] {
     width: auto;
     margin-right: 5px;
+    accent-color: rgb(241, 15, 211);
 }
 
 input[type="color"] {
